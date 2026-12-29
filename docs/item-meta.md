@@ -1090,10 +1090,24 @@ item:
 
 ## Tooltip styles
 
+Only available in 1.21.2+.
+
 Example:
 ```yaml
 item:
   material: DIRT
   quantity: 64
   tooltipStyle: "minecraft:rainbow"
+```
+
+## Hide Tooltip
+
+Only available in 1.20.5+.
+
+Example:
+```yaml
+item:
+  material: DIRT
+  quantity: 64
+  hideTooltip: true
 ```
