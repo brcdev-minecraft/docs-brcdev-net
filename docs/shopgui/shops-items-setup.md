@@ -1214,7 +1214,7 @@ blocks:
 
 ### GUIs
 
-You can enable and disable the various transaction GUIs on a per-shop and per-item scope.
+You can enable and disable the various transaction GUIs and functionalities on a per-shop and per-item scope.
 
 ```yaml
 armor:
@@ -1224,6 +1224,7 @@ armor:
   enableSellGUI: true
   enableBuyMoreGUI: true
   enableSellMoreGUI: true
+  enableBuyFullInventory: true
   items:
     1:
       # GUI Options
@@ -1231,6 +1232,7 @@ armor:
       enableBuyMoreGUI: true
       enableSellGUI: true
       enableSellMoreGUI: true
+      enableBuyFullInventory: true
       # Physical item properties
       type: item
       item:
